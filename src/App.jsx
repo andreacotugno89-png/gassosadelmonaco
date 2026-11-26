@@ -20,7 +20,7 @@ const CONTATTI = {
   tel:       "+39 333 381 5608",
   telHref:   "+393333815608",
   instagram: "dipasquale1912",
-  facebook:  "#",   // DA FARE: il link della pagina Facebook, lo manda la famiglia
+  facebook:  "#", "https://www.facebook.com/dipasquale1912"
 };
 
 /* Gli ordini passano per email: oggetto e testo già scritti */
